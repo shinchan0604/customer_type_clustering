@@ -1,7 +1,7 @@
 
 # Credit Card Customer Segmentation using K-Means
 
-## Project Overview
+## Overview
 
 This project applies K-Means clustering to segment credit card customers based on their spending and payment behavior. The objective is to group similar customers together and identify distinct financial personas.
 
